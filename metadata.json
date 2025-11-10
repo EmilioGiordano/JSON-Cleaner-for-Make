@@ -1,0 +1,5 @@
+{
+  "name": "JSON Cleaner",
+  "description": "A simple tool to remove unnecessary backslashes and format messy JSON text. Paste your text, click clean, and get a beautified, valid JSON output.",
+  "requestFramePermissions": []
+}
